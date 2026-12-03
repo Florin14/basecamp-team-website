@@ -127,3 +127,52 @@
     min-height: 0;
   }
 }
+
+/* Pe telefon, articolele obișnuite devin rânduri: imagine mică + titlu. */
+@media (max-width: 640px) {
+  .card:not(.featured) {
+    flex-direction: row;
+    align-items: stretch;
+    height: auto;
+    border-radius: var(--r);
+  }
+  .card:not(.featured) .media {
+    flex: 0 0 34%;
+  }
+  .card:not(.featured) .media img {
+    height: 100%;
+    aspect-ratio: auto;
+    min-height: 96px;
+  }
+  .card:not(.featured) .category {
+    left: 0.45rem;
+    top: 0.45rem;
+    font-size: 0.6rem;
+    padding: 0.18rem 0.45rem;
+  }
+  .card:not(.featured) .body {
+    padding: 0.75rem 0.9rem;
+    gap: 0.3rem;
+  }
+  .card:not(.featured) .title {
+    font-size: 0.98rem;
+  }
+  .card:not(.featured) .excerpt,
+  .card:not(.featured) .more {
+    display: none;
+  }
+  .card:not(.featured) .meta {
+    font-size: 0.72rem;
+    order: 2;
+  }
+  .featured .body {
+    padding: 1.1rem 1.2rem 1.3rem;
+  }
+  .featured .excerpt {
+    font-size: 0.92rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}

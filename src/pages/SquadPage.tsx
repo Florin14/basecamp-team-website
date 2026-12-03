@@ -80,7 +80,7 @@ export function SquadPage() {
             titleId="golgheteri"
             sub="Total goluri în tricoul clubului, în toate competițiile."
           />
-          <Reveal className={styles.scorers} stagger={90}>
+          <Reveal className={`m-rail ${styles.scorers}`} stagger={90}>
             {topScorers(5).map((player, i) => (
               <article key={player.id} className={cx('panel', styles.scorer)}>
                 <span className={styles.rank}>{i + 1}</span>

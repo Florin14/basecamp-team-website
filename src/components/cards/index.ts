@@ -1,4 +1,3 @@
-export { CompetitionCard } from './CompetitionCard';
 export { FormPills } from './FormPills';
 export { MatchCard } from './MatchCard';
 export { NewsCard } from './NewsCard';

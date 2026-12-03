@@ -89,3 +89,15 @@
     --nav-h: 66px;
   }
 }
+
+/* Fontul tehnic pentru etichetele „HUD”. */
+:root {
+  --font-mono: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace;
+  /* Înălțimea barei de navigare de jos; 0 când nu există. */
+  --dock-h: 0px;
+}
+@media (max-width: 860px) {
+  :root {
+    --dock-h: 62px;
+  }
+}

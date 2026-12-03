@@ -770,3 +770,90 @@ h4 {
 .route-fallback {
   min-height: 70svh;
 }
+
+/* =========================================================
+   Densitate pe mobil — mai puțin spațiu gol, mai puțin scroll.
+   ========================================================= */
+@media (max-width: 720px) {
+  .section {
+    padding: 2.75rem 0;
+  }
+  .section--tight {
+    padding: 2rem 0;
+  }
+  .h2 {
+    font-size: clamp(1.65rem, 1.2rem + 3vw, 2.2rem);
+    margin-bottom: 0.7rem;
+  }
+  .lead {
+    font-size: 0.98rem;
+    line-height: 1.6;
+  }
+  .eyebrow {
+    margin-bottom: 0.6rem;
+  }
+}
+
+/* Loc pentru bara de navigare de jos, ca ultimul conținut să nu stea sub ea. */
+body {
+  padding-bottom: calc(var(--dock-h) + env(safe-area-inset-bottom, 0px));
+}
+
+/* ---------- Carusel cu swipe, doar pe mobil ----------
+   O grilă desktop devine, sub 720px, un șir orizontal cu snap. */
+@media (max-width: 720px) {
+  .m-rail {
+    display: flex !important;
+    gap: 0.85rem !important;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 1rem;
+    scrollbar-width: none;
+    margin-inline: -1rem;
+    padding: 0.25rem 1rem 0.9rem;
+  }
+  .m-rail::-webkit-scrollbar {
+    display: none;
+  }
+  .m-rail > * {
+    flex: 0 0 var(--rail-item, 80%);
+    min-width: 0;
+    scroll-snap-align: start;
+  }
+}
+
+/* Indicator „glisează” sub un carusel de mobil. */
+.swipe-hint {
+  display: none;
+}
+@media (max-width: 720px) {
+  .swipe-hint {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    margin-top: 0.1rem;
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--text-mute);
+  }
+  .swipe-hint::after {
+    content: '';
+    width: 28px;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--grad);
+    animation: swipeHint 1.8s var(--ease-io) infinite;
+  }
+}
+@keyframes swipeHint {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(8px);
+  }
+}

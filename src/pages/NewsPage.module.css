@@ -36,3 +36,27 @@
   text-align: center;
   color: var(--text-mute);
 }
+
+@media (max-width: 720px) {
+  .filters {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    margin-inline: -1rem;
+    padding: 0.2rem 1rem;
+  }
+  .filters::-webkit-scrollbar {
+    display: none;
+  }
+  .filter {
+    flex: none;
+    padding: 0.45rem 0.9rem;
+    font-size: 0.85rem;
+  }
+  .lead {
+    margin-bottom: 0.9rem;
+  }
+  .grid {
+    gap: 0.7rem;
+  }
+}

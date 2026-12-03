@@ -144,3 +144,44 @@ a.contactLine {
     align-items: center;
   }
 }
+
+/* Subsol compact pe telefon: linkurile pe rânduri, nu pe coloane lungi. */
+@media (max-width: 560px) {
+  .footer {
+    padding-top: 2rem;
+  }
+  .top {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.4rem 1rem;
+    padding-bottom: 1.4rem;
+  }
+  .brand {
+    grid-column: 1 / -1;
+  }
+  .motto {
+    margin-top: 0.5rem;
+  }
+  .top > nav.col {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.35rem 1rem;
+  }
+  .top > nav.col .colTitle {
+    flex-basis: 100%;
+    margin-bottom: 0;
+  }
+  .colTitle {
+    margin-bottom: 0.1rem;
+  }
+  .col {
+    gap: 0.35rem;
+  }
+  .top > .col:nth-child(4) {
+    grid-column: 1 / -1;
+  }
+  .bottom {
+    gap: 0.3rem;
+    font-size: 0.8rem;
+  }
+}

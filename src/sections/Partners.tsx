@@ -147,26 +147,28 @@ export function Partners() {
             <p className={styles.tiersLabel}>
               Model recurent lunar — recomandat, pentru stabilitate financiară
             </p>
-            {monthlyTiers.map((item) => (
-              <article
-                key={item.id}
-                className={cx(styles.tierCard, item.featured && styles.tierFeatured)}
-              >
-                <div className={styles.tierHead}>
-                  <h3 className={styles.tierName}>{item.name}</h3>
-                  <p className={styles.tierPrice}>
-                    {item.price} <span>{item.period}</span>
-                  </p>
-                </div>
-                <ul className={styles.tierPerks}>
-                  {item.perks.map((perk) => (
-                    <li key={perk}>
-                      <Check size={14} /> {perk}
-                    </li>
-                  ))}
-                </ul>
-              </article>
-            ))}
+            <div className={`m-rail ${styles.tierList}`}>
+              {monthlyTiers.map((item) => (
+                <article
+                  key={item.id}
+                  className={cx(styles.tierCard, item.featured && styles.tierFeatured)}
+                >
+                  <div className={styles.tierHead}>
+                    <h3 className={styles.tierName}>{item.name}</h3>
+                    <p className={styles.tierPrice}>
+                      {item.price} <span>{item.period}</span>
+                    </p>
+                  </div>
+                  <ul className={styles.tierPerks}>
+                    {item.perks.map((perk) => (
+                      <li key={perk}>
+                        <Check size={14} /> {perk}
+                      </li>
+                    ))}
+                  </ul>
+                </article>
+              ))}
+            </div>
 
             <div className={styles.season}>
               <p className={styles.seasonLabel}>Alternativ, cu plată unică</p>
