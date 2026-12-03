@@ -4,6 +4,7 @@ import { BrowserRouter } from 'react-router-dom';
 import App from './App';
 import { DataProvider } from './data';
 import './styles/global.css';
+import './styles/hud.css';
 
 const container = document.getElementById('root');
 if (!container) throw new Error('Elementul #root lipsește din index.html');

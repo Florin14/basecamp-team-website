@@ -65,3 +65,19 @@
     gap: 1.4rem;
   }
 }
+
+@media (max-width: 720px) {
+  .head {
+    margin-bottom: 1.4rem;
+  }
+  .row {
+    gap: 0.8rem;
+  }
+  .title {
+    margin-bottom: 0.5rem;
+  }
+  .action :global(.btn--sm) {
+    padding: 0.5rem 0.8rem;
+    font-size: 0.82rem;
+  }
+}

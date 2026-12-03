@@ -495,3 +495,13 @@
     grid-template-columns: 1fr;
   }
 }
+
+.tierList {
+  display: grid;
+  gap: 0.9rem;
+}
+@media (max-width: 720px) {
+  .tierList {
+    --rail-item: 82%;
+  }
+}

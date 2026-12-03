@@ -149,3 +149,56 @@
   color: var(--text-strong);
   line-height: 1.1;
 }
+
+/* Card îngust (două pe rând, pe telefon): totul se strânge proporțional. */
+.card {
+  container-type: inline-size;
+}
+@container (max-width: 240px) {
+  .number {
+    font-size: 2.6rem;
+    top: 0.35rem;
+    right: 0.6rem;
+  }
+  .captain {
+    top: 0.55rem;
+    left: 0.55rem;
+    font-size: 0.58rem;
+    padding: 0.18rem 0.45rem;
+  }
+  .media img {
+    aspect-ratio: 1 / 1.02;
+  }
+  .body {
+    padding: 0.7rem 0.8rem 0;
+  }
+  .position {
+    font-size: 0.6rem;
+    letter-spacing: 0.1em;
+  }
+  .name {
+    font-size: 0.95rem;
+    margin: 0.15rem 0 0.15rem;
+    line-height: 1.2;
+  }
+  .meta {
+    font-size: 0.7rem;
+    line-height: 1.4;
+  }
+  .stats {
+    margin-top: 0.55rem;
+    padding-top: 0.5rem;
+    gap: 0.3rem;
+  }
+  .stats dd {
+    font-size: 1rem;
+  }
+  .stats dt {
+    font-size: 0.58rem;
+  }
+}
+@media (max-width: 560px) {
+  .card {
+    padding-bottom: 0.8rem;
+  }
+}

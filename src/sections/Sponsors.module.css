@@ -100,3 +100,9 @@
   font-style: italic;
   color: var(--text-strong);
 }
+
+@media (max-width: 720px) {
+  .slots {
+    --rail-item: 64%;
+  }
+}

@@ -120,3 +120,29 @@ export const Check = ({ size = 16, ...p }: IconProps) => (
     <path d="m5 12.5 4.5 4.5L19 7" />
   </svg>
 );
+
+export const Home = ({ size = 20, ...p }: IconProps) => (
+  <svg {...base(size)} {...p}>
+    <path d="M4 10.5 12 4l8 6.5V19a1.5 1.5 0 0 1-1.5 1.5H15v-5.5H9v5.5H5.5A1.5 1.5 0 0 1 4 19Z" />
+  </svg>
+);
+
+export const News = ({ size = 20, ...p }: IconProps) => (
+  <svg {...base(size)} {...p}>
+    <rect x="3.5" y="4.5" width="14" height="15" rx="2" />
+    <path d="M17.5 8.5h2a1 1 0 0 1 1 1V18a1.5 1.5 0 0 1-3 0M7 8.5h7M7 12h7M7 15.5h4" />
+  </svg>
+);
+
+export const Shield = ({ size = 20, ...p }: IconProps) => (
+  <svg {...base(size)} {...p}>
+    <path d="M12 3 5 6v5.5c0 4.4 3 8 7 9.5 4-1.5 7-5.1 7-9.5V6Z" />
+    <path d="m9 12 2 2 4-4" />
+  </svg>
+);
+
+export const Facebook = ({ size = 18, ...p }: IconProps) => (
+  <svg {...base(size)} {...p}>
+    <path d="M14 8h2.5V4.5H14a4 4 0 0 0-4 4V11H7.5v3.5H10V21h3.5v-6.5H16l.5-3.5h-3V9a1 1 0 0 1 1-1Z" />
+  </svg>
+);

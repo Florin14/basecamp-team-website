@@ -39,3 +39,12 @@
     opacity: 0;
   }
 }
+
+@media (max-width: 860px) {
+  .fab {
+    width: 44px;
+    height: 44px;
+    right: 0.8rem;
+    bottom: calc(var(--dock-h) + 0.8rem + env(safe-area-inset-bottom, 0px));
+  }
+}

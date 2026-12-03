@@ -3,6 +3,7 @@ import { Outlet, useLocation } from 'react-router-dom';
 import { BackToTop } from './BackToTop';
 import { Cursor } from './Cursor';
 import { Footer } from './Footer';
+import { MobileDock } from './MobileDock';
 import { Nav } from './Nav';
 import { PageTransition } from './PageTransition';
 import { Preloader } from './Preloader';
@@ -51,6 +52,7 @@ export function Layout() {
       </main>
       <Footer />
       <BackToTop />
+      <MobileDock />
     </>
   );
 }

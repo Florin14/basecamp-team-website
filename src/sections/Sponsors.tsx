@@ -45,7 +45,7 @@ export function Sponsors() {
           </Reveal>
         ) : (
           <>
-            <Reveal className={styles.slots} stagger={110}>
+            <Reveal className={`m-rail ${styles.slots}`} stagger={110}>
               {coveragePlan.map((row, i) => {
                 const tier = monthlyTiers[monthlyTiers.length - 1 - i];
                 return (

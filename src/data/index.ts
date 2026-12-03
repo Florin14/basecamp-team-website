@@ -67,3 +67,5 @@ export { DataProvider, useClubData } from './DataProvider';
 export { staff } from './staff';
 export { mainSponsor, sponsors } from './sponsors';
 export type * from './types';
+export { contactChannels } from './contactChannels';
+export type { ContactChannel } from './contactChannels';
